@@ -8,10 +8,23 @@ on:
             - "CHANGELOG.md"
             - ".release-please-manifest.json"
             - "release-please-config.json"
+    # Re-check main after every merge. Two green PRs can still combine badly, and
+    # FlakeHub publishes only a commit that passed here.
+    push:
+        branches: ["main"]
+        paths-ignore:
+            - "CHANGELOG.md"
+            - ".release-please-manifest.json"
+            - "release-please-config.json"
 name: CI
 permissions:
     contents: read
     pull-requests: read
+# A newer push makes the running job obsolete, on a PR and on main. The run on
+# main's newest commit still checks everything merged before it.
+concurrency:
+    group: ci-${{ github.workflow }}-${{ github.ref }}
+    cancel-in-progress: true
 jobs:
     checks:
         name: ${{ matrix.check }} (${{ matrix.os }})
@@ -21,10 +34,9 @@ jobs:
                 check: [lint, vet, test, build]
         runs-on: ${{ matrix.os }}
         steps:
+            # Default checkout. On a PR this is the merge commit (PR + main), on a
+            # push it is the pushed commit.
             - uses: actions/checkout@v7
-              with:
-                  repository: ${{ github.event.pull_request.head.repo.full_name }}
-                  ref: ${{ github.head_ref }}
 
             # oku installs go, golangci-lint and just at the versions oku.lock
             # pins. The action installs the oku release of its own tag.
