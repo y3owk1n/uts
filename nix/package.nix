@@ -114,7 +114,7 @@ else
 
     # scripts/update-nix-hashes.sh writes this, and the four zip hashes above.
     # The nix-hashes workflow runs it after every push to main.
-    vendorHash = "sha256-rqfJc8R60x7l8m5I9kCOpcxROmskj8N8vpoaMvbZh/8=";
+    vendorHash = "sha256-rzEmfmK5m7bePbHkxwcOWrfstPak1oSxBBeqJUe1J+8=";
 
     ldflags = [
       "-s"
