@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/y3owk1n/uts/compare/v0.4.0...v0.4.1) (2026-12-26)
+
+
+### Documentation
+
+* **readme:** add a uts icon ([#94](https://github.com/y3owk1n/uts/issues/94)) ([04aee9c](https://github.com/y3owk1n/uts/commit/04aee9c624eabf98a3583b79fe701c4c4df7edcd))
+
 ## [0.4.0](https://github.com/y3owk1n/uts/compare/v0.3.0...v0.4.0) (2026-09-22)
 
 
