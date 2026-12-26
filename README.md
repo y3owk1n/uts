@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/logo/icon.svg" alt="uts icon" width="128">
+
 # uts
 
 **The universal remote for your media files.**

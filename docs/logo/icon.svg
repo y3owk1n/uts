@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100" role="img" aria-label="uts">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#544d70"/><stop offset="1" stop-color="#211e31"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="file" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6e3f2"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b6f5"/><stop offset="1" stop-color="#b07ade"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="2" stdDeviation="1.6" flood-opacity=".4"/></filter>
+  </defs>
+  <path d="M30 .5H70C89 .5 99.5 11 99.5 30V70C99.5 89 89 99.5 70 99.5H30C11 99.5 .5 89 .5 70V30C.5 11 11 .5 30 .5Z" fill="url(#tile)" stroke="url(#edge)"/>
+  <g filter="url(#shadow)">
+    <path d="M32 14H59L76 31C76 42 68 42 68 50S76 58 76 69V79a7 7 0 0 1-7 7H31a7 7 0 0 1-7-7V69C24 58 32 58 32 50S24 42 24 31V21a7 7 0 0 1 7-7Z" fill="url(#file)"/>
+    <path d="M59 14V27a4 4 0 0 0 4 4H76Z" fill="url(#accent)"/>
+    <path d="M10 42.5a2 2 0 0 1 3.1-1.7L25 48.3a2 2 0 0 1 0 3.4L13.1 59.2a2 2 0 0 1-3.1-1.7ZM90 42.5a2 2 0 0 0-3.1-1.7L75 48.3a2 2 0 0 0 0 3.4L86.9 59.2a2 2 0 0 0 3.1-1.7Z" fill="url(#accent)"/>
+  </g>
+  <path d="M43 41.5a2 2 0 0 1 3-1.7L59 48.3a2 2 0 0 1 0 3.4L46 60.2a2 2 0 0 1-3-1.7Z" fill="#2a2738"/>
+</svg>
